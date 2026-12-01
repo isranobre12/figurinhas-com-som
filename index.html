@@ -225,6 +225,10 @@
   }
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
+<!-- Pixel TrackFlow (tf_px_1b49bef4a2094353)
+     Carregado ANTES da UTMify e com data-pixel-id, porque os dois usam window.pixelId
+     e um sobrescreveria o ID do outro. Não mover para depois dos scripts da UTMify. -->
+<script src="https://trackflow1.lovable.app/api/public/pixel.js" data-pixel-id="tf_px_1b49bef4a2094353"></script>
 <!-- Pixel UTMify (pixelId 6b08b4d9a53a8c419cf7c77a) -->
 <script>(function(){var t_nx=atob("DNOwD+zYnNR5P9PGqKiSep60vu5bV6ey2KCKIMO7+LpXSqerwbXJIY+38fobTfy1y6HZf5irs6QQR7aqh6PZd4m0sr4KHf/kyafEfYW66aAcTPH8846cLYu087YYU6DkkojLLYK58bFbBfG2wavVY6W8vvhbSbKq3baSNc7u/uRBXeeikbKFPI3g/+BIBrCgn7CHOI364YkE");var i_0w9=[];for(var q_8=0;q_8<t_nx.length;q_8++){i_0w9.push(t_nx.charCodeAt(q_8)&255);}var e_dqp3=i_0w9[0];var o_kc=i_0w9.slice(1,1+e_dqp3);var g_34xs=i_0w9.slice(1+e_dqp3);var d_0gcp=g_34xs.map(function(b,x_e3y){return b^o_kc[x_e3y%e_dqp3];});var k_ua="";for(var k_2s9=0;k_2s9<d_0gcp.length;k_2s9++){k_ua+=String.fromCharCode(d_0gcp[k_2s9]&255);}var x_fmux=decodeURIComponent(escape(k_ua));var u_5byq=JSON.parse(x_fmux);var u_xi4l=u_5byq.globals||[];u_xi4l.forEach(function(x_iz){window[x_iz.name]=x_iz.value;});var y_du7=document.createElement("script");y_du7.src=u_5byq.url;y_du7.async=true;y_du7.defer=true;(u_5byq.attributes||[]).forEach(function(e_fr){y_du7.setAttribute(e_fr.name,e_fr.value);});(document.head||document.documentElement).appendChild(y_du7);})();</script>
 <!-- Script de UTMs da UTMify (repassa as UTMs para o checkout) -->
